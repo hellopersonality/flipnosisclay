@@ -1,0 +1,17 @@
+{
+  "name": "Flipnosis Clay",
+  "short_name": "Flip Clay",
+  "description": "A coin-and-dice chance machine. One press, a lot happens.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0c1c",
+  "theme_color": "#0f0c1c",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
