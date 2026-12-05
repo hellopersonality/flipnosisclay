@@ -7,6 +7,8 @@ Saved data uses the `flipClay.` prefix and its own offline cache, so runs and se
 ## The clay look
 All in `index.html`: `CLAY` (the first script) remodels flat art in the browser (rounded bevels, lumps, thumbprints, studio light, soft shadow) and caches the result as sprites. The `CLAY SKIN` section at the end of the main script swaps the drawing functions for clay ones. There is no light mode, and CRT is off by default.
 
+Everything moves in stop-motion: the tabletop (hills, coils, lumps, worms), the tray floor, the pieces, lettering, cabinet, buttons, panels, cards and stickers. Body text stays still so it reads easily. Turning Juice off, or the device's reduced-motion setting, holds it all still.
+
 ## How it plays
 - **Level 1** starts you with a d6 in the first lineup slot and free plays (no limit). Fill the bar to level up. The first level-up offers no legendaries yet, so the first pick stays easy to read.
 - **Level ups** offer upgrade cards (Common / Rare / Legendary), survivor-style: usually three, sometimes a Lucky Deal of four (about 1 in 5), and always an Era Bonus of five when you finish an era (levels 10, 20, ...). The count is saved, so a reload can't re-roll it, and rerolls keep it. Rerolls are earned every 4 levels.
